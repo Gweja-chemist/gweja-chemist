@@ -1,0 +1,189 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+  background: #2ecc71;
+  color: white;
+  padding: 20px;
+}
+
+.brand {
+  font-size: 36px;
+}
+
+.cross {
+  color: white;
+}
+
+.brand-name {
+  color: red;
+}
+
+/* HERO */
+.hero {
+  background: #e6f7ef; /* faint light green, same as products section */
+  padding: 80px 20px;
+  color: #333; /* text color for readability */
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.hero-text h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-text a.whatsapp-btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #25D366;
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.hero-text a.whatsapp-btn:hover {
+  background: #1ebe5d;
+}
+
+/* HERO IMAGES */
+.hero-images {
+  display: flex;
+  justify-content: center;
+  gap: 60px; /* space between images */
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.hero-img {
+  width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* SERVICES */
+.service-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-box {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 8px;
+  border-top: 5px solid #e74c3c;
+}
+
+/* PRODUCTS SECTION */
+.products {
+  padding: 30px;
+  background: #e6f7ef; /* faint light green, lighter than hero */
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-size: 28px;
+}
+
+/* Flex container for all categories */
+.product-catalog {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px; /* space between categories */
+}
+
+/* Individual category box */
+.product-category {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 250px; /* responsive width */
+  max-width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Category titles */
+.category-title {
+  color: #27ae60;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Buttons inside each category */
+.product-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.product-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #25D366;
+  color: white !important;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.product-btn:hover {
+  background-color: #1ebe5d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-catalog {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ABOUT & CONTACT */
+.about p, .contact p {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* CTA */
+.cta {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: white;
+  padding: 40px;
+}
+
+/* FOOTER */
+footer {
+  background: #1d3557;
+  color: white;
+  padding: 20px;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+}
